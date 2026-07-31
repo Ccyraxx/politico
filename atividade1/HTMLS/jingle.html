@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Jingle - Mestre Byte</title>
+
+    <style>
+        .secao-jingle {
+            color: #dddd38;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+        .player-musica {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .container-embed audio {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .link-externo a {
+            color: #dddd38;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .link-externo a:hover {
+            color: #ffffff;
+        }
+
+        .letra-container {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .content{
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <header class="menu-wrapper">
+        <div class="menu">
+            <div class="logo-area">
+                <img src="/fotos/WhatsApp Image 2026-07-03 at 13.57.39 (1).jpeg" alt="Logo" class="logo">
+                <h1>Mestre Byte N° 42</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="proposta.html">Propostas</a>
+                <a href="agenda.html">Agenda</a>
+                <a href="album.html">Álbum</a>
+                <a href="jingle.html" class="active">Jingle</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="content flex-column">
+            <h2>JINGLE OFICIAL DA CAMPANHA 🎵</h2>
+            
+            <div class="player-musica">
+                <audio id="meuAudio" controls>
+                    <source src="/musica/Jingle – Goku Presidente.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Mestre Byte N° 42 — Compilando um futuro sem bugs para a nossa cidade! | IFPR</p>
+    </footer>
+
+</body>
+</html>

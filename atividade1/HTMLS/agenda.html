@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Agenda - Mestre Byte</title>
+
+    <style>
+        .tabela-agenda {
+            width: 100%; 
+            border: solid 3px black;
+            border-radius: 25px;
+            margin: 30px 0;
+            padding: 15px;
+            box-shadow: 0 8px 50px rgba(244, 198, 70, 0.971); 
+            font-size: 1.1rem;
+        }
+
+        tr, td, th {
+            border: solid 1px black; 
+            border-radius: 5px;
+            box-shadow: 0 8px 7px rgba(244, 160, 70, 0.971); 
+            color: rgb(52, 20, 9);
+            padding: 12px 15px; 
+        }
+
+        .content { 
+            padding: 50px; 
+            border-radius: 25px; 
+            box-shadow: 0 8px 500px rgba(244, 70, 70, 0.971); 
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        p.subtitulo-agenda {
+            border: solid 3px black;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: left; 
+            box-shadow: 0 8px 7px rgba(244, 160, 70, 0.971); 
+            color: rgb(52, 20, 9);
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            border: solid 3px black;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center; /* Centraliza o título */
+            box-shadow: 0 8px 7px rgba(244, 160, 70, 0.971); 
+            color: rgb(52, 20, 9);
+            width: 100%;
+            box-sizing: border-box;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="menu-wrapper">
+        <div class="menu">
+            <div class="logo-area">
+                <img src="/fotos/WhatsApp Image 2026-07-03 at 13.57.39 (1).jpeg" alt="Logo" class="logo">
+                <h1>Mestre Byte N° 42</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="proposta.html">Propostas</a>
+                <a href="agenda.html" class="active">Agenda</a>
+                <a href="album.html">Álbum</a>
+                <a href="jingle.html">Jingle</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="content flex-column">
+            <h2>AGENDA DE CAMPANHA - ATUALIZAÇÕES DO SISTEMA</h2>
+            <p class="subtitulo-agenda">Acompanhe os próximos patches e eventos presenciais do Mestre Byte:</p>
+            
+            <table class="tabela-agenda">
+                <thead>
+                    <tr>
+                        <th>Dia e Horário</th>
+                        <th>Evento / Patch</th>
+                        <th>Descrição Técnica / Objetivo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Segunda-feira (08:00)</strong></td>
+                        <td>Mutirão do Feriado Semanal</td>
+                        <td>Teste beta do feriado oficial na segunda-feira. Todo mundo dormindo até mais tarde para compilar as energias.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Quarta-feira (14:00)</strong></td>
+                        <td>Inauguração do Ponto de Acesso</td>
+                        <td>Instalação do primeiro roteador de Wi-Fi exclusivo para pombos na praça central. Levem seus notebooks (e guardanapos).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sexta-feira (16:00)</strong></td>
+                        <td>Teste de Hardware no IFPR</td>
+                        <td>Caminhada oficial testando os protótipos de ar-condicionado instalados nas calçadas rumo ao instituto.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sábado (10:00)</strong></td>
+                        <td>Grande Torneio de Pula-Pula</td>
+                        <td>Demonstração técnica do novo asfalto emborrachado na avenida principal. Capacete obrigatório!</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <p>&copy; 2026 Mestre Byte N° 42 — Compilando um futuro sem bugs para a nossa cidade! | IFPR</p>
+    </footer>
+    
+</body>
+</html>
